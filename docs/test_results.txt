@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python
+cachedir: .pytest_cache
+rootdir: <project folder>
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.13.0
+collecting ... collected 13 items
+
+tests/test_analysis.py::test_summary_statistics_columns PASSED           [  7%]
+tests/test_analysis.py::test_frequency_percent_sums_to_100 PASSED        [ 15%]
+tests/test_analysis.py::test_frequency_invalid_column_raises PASSED      [ 23%]
+tests/test_analysis.py::test_generator_is_reproducible PASSED            [ 30%]
+tests/test_analysis.py::test_pipeline_creates_outputs PASSED             [ 38%]
+tests/test_loader.py::test_load_valid_csv PASSED                         [ 46%]
+tests/test_loader.py::test_load_missing_file_raises PASSED               [ 53%]
+tests/test_loader.py::test_load_unsupported_format_raises PASSED         [ 61%]
+tests/test_preprocess.py::test_valid_input_is_standardised PASSED        [ 69%]
+tests/test_preprocess.py::test_missing_values_are_filled PASSED          [ 76%]
+tests/test_preprocess.py::test_duplicates_removed PASSED                 [ 84%]
+tests/test_preprocess.py::test_invalid_dates_dropped PASSED              [ 92%]
+tests/test_preprocess.py::test_missing_required_column_raises PASSED     [100%]
+
+============================== 13 passed in 1.41s ==============================
