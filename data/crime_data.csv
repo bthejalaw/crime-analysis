@@ -1,0 +1,1021 @@
+incident_id,date,district,crime_type,severity,time_of_day,victim_age,weapon_used,arrested
+1,2023-03-07,East,Vandalism,4,Afternoon,19,No,No
+2,2024-07-18,North,Vehicle Theft,2,Night,43,No,No
+3,2024-04-22,North,Cybercrime,2,Night,34,No,No
+4,2023-11-17,West,Robbery,4,Morning,46,No,No
+5,2023-11-13,North,Robbery,4,Afternoon,45,No,Yes
+6,2024-09-18,Central,VANDALISM ,3,Afternoon,14,Yes,Yes
+7,2023-03-04,Central,Burglary,2,Afternoon,14,No,No
+8,2024-05-24,North,Vehicle Theft,2,Night,23,No,No
+9,2023-05-28,West,Robbery,1,Evening,19,No,No
+10,2023-03-10,South,Theft,1,Evening,45,No,No
+11,2024-01-20,West,Theft,3,Afternoon,39,Yes,Yes
+12,2024-12-13,North,Vehicle Theft,4,Morning,49,No,Yes
+13,2024-06-21,North,Theft,3,Afternoon,,No,Yes
+14,2024-07-09,Central,Burglary,1,Night,37,No,Yes
+15,2024-06-07,North,Burglary,3,Evening,51,No,No
+16,2024-07-27,South,Theft,3,Afternoon,41,No,No
+17,2024-01-10,West,Burglary,5,Night,35,Yes,No
+18,2023-04-04,North,Vandalism,1,Morning,55,Yes,No
+19,2024-09-05,East,Theft,3,Afternoon,36,Yes,No
+20,2023-11-25,East,Vehicle Theft,5,Afternoon,30,No,Yes
+21,2024-01-01,North,VEHICLE THEFT ,3,Night,22,Yes,No
+22,2023-09-28,West,ASSAULT ,4,Night,44,No,Yes
+23,2023-05-14,South,Theft,3,Evening,51,No,No
+24,2024-11-07,Central,Fraud,3,Morning,33,No,No
+25,2024-07-24,West,Theft,4,Afternoon,52,No,Yes
+26,invalid,West,Assault,2,Evening,6,No,Yes
+27,2023-10-21,Central,Cybercrime,4,Afternoon,33,No,Yes
+28,2024-08-23,West,CYBERCRIME ,1,Night,33,No,No
+29,2024-02-03,West,Vandalism,3,Night,24,No,Yes
+30,2023-11-20,West,Burglary,3,Evening,67,No,Yes
+31,2023-11-25,North,Fraud,2,Night,33,No,Yes
+32,2023-06-15,East,Vandalism,3,Night,28,No,No
+33,2023-03-09,South,Assault,2,Evening,34,No,No
+34,2024-02-09,East,Fraud,2,Evening,6,No,No
+35,2024-10-10,East,Theft,3,Night,23,Yes,No
+36,2023-02-16,East,Theft,2,Afternoon,48,No,Yes
+37,2024-09-18,South,Robbery,3,Night,25,No,No
+38,2024-08-27,East,Theft,2,Morning,22,Yes,Yes
+39,2023-07-22,South,Theft,4,Evening,52,No,Yes
+40,2024-04-06,Central,Vehicle Theft,2,Night,,No,No
+41,2023-05-01,Central,Cybercrime,2,Evening,41,Yes,Yes
+42,2024-07-07,West,Robbery,2,Evening,28,No,Yes
+43,2024-05-26,West,Vehicle Theft,4,Evening,31,No,No
+44,2023-09-16,,Cybercrime,3,Afternoon,23,No,No
+45,2023-02-19,Central,Theft,3,Afternoon,20,No,Yes
+46,2024-12-09,East,Assault,4,Afternoon,19,No,Yes
+47,2023-11-22,Central,Assault,1,Evening,25,No,No
+48,2024-10-13,North,Theft,3,Evening,20,No,Yes
+49,2024-05-09,North,Vandalism,5,Afternoon,12,No,Yes
+50,2024-07-22,Central,Assault,3,Night,37,No,No
+51,2024-07-08,West,Assault,3,Afternoon,37,No,No
+52,2023-05-23,South,Theft,4,Evening,58,No,No
+53,2023-09-23,North,Theft,4,Evening,25,No,No
+54,2023-12-07,South,Cybercrime,1,Afternoon,38,No,Yes
+55,2023-12-30,Central,Theft,1,Night,38,No,No
+56,2023-02-01,South,Burglary,3,Evening,30,No,No
+57,2024-02-03,South,Burglary,2,Morning,44,No,Yes
+58,2023-04-23,North,Robbery,4,Night,45,No,No
+59,2024-06-26,West,Fraud,3,Night,39,No,Yes
+60,2024-05-13,North,ROBBERY ,1,Night,30,Yes,No
+61,2024-11-04,,Theft,2,Night,29,No,No
+62,2024-06-27,South,Burglary,1,Night,15,No,No
+63,2023-09-25,,Vehicle Theft,3,Afternoon,23,No,No
+64,2024-12-07,North,Fraud,3,Evening,25,Yes,No
+65,2023-10-27,Central,Fraud,3,Evening,18,No,Yes
+66,2023-08-26,West,Fraud,4,Afternoon,40,No,No
+67,2024-10-23,South,Vandalism,4,Afternoon,51,No,No
+68,2023-09-28,Central,Theft,3,Morning,21,Yes,Yes
+69,2023-02-25,East,Assault,1,Evening,38,No,No
+70,2023-12-09,North,Robbery,4,Night,,No,Yes
+71,2024-08-03,West,Burglary,4,Night,30,No,No
+72,2023-05-19,North,Vehicle Theft,3,Afternoon,24,Yes,No
+73,2023-12-04,South,Robbery,4,Afternoon,42,No,No
+74,2023-04-05,South,Vandalism,2,Evening,,No,No
+75,2024-05-16,North,Vehicle Theft,5,Evening,48,No,Yes
+76,2023-12-14,South,Robbery,2,Night,31,Yes,No
+77,2023-08-30,Central,CYBERCRIME ,4,Night,25,No,Yes
+78,2023-06-15,East,Fraud,1,Night,16,No,Yes
+79,2024-02-17,East,Vehicle Theft,2,Night,38,No,No
+80,2024-05-03,West,Assault,5,Night,47,No,No
+81,2024-11-17,North,Robbery,3,Evening,38,No,Yes
+82,2023-11-16,North,Robbery,4,Morning,65,No,Yes
+83,2023-04-28,South,Theft,3,Morning,54,Yes,Yes
+84,2024-08-30,East,Assault,3,Afternoon,30,No,Yes
+85,2024-04-04,West,Cybercrime,5,Afternoon,30,No,Yes
+86,2024-05-26,Central,Fraud,3,Afternoon,41,No,No
+87,2023-03-12,North,Theft,1,Night,22,No,Yes
+88,2023-08-17,North,Burglary,2,Afternoon,50,No,Yes
+89,2024-07-14,North,Theft,4,Night,39,Yes,No
+90,2024-08-30,South,Theft,3,Night,38,No,No
+91,2023-11-14,West,Cybercrime,1,Evening,44,No,Yes
+92,2024-08-10,Central,Assault,2,Evening,58,No,Yes
+93,2024-09-06,West,Burglary,2,Afternoon,36,No,Yes
+94,2023-10-10,East,Fraud,3,Evening,32,Yes,No
+95,2024-10-17,East,Theft,1,Afternoon,55,Yes,Yes
+96,2023-07-30,East,Burglary,2,Night,,No,Yes
+97,2023-06-24,Central,Vandalism,2,Afternoon,30,No,No
+98,2024-05-13,East,Fraud,4,Afternoon,34,No,Yes
+99,2024-04-09,North,Cybercrime,4,Night,37,No,Yes
+100,2023-04-13,South,Fraud,3,Evening,39,No,Yes
+101,2024-08-30,East,Assault,3,Evening,15,No,No
+102,2023-05-26,East,Vandalism,3,Evening,12,No,No
+103,2024-08-10,North,Cybercrime,2,Afternoon,22,No,No
+104,2023-01-06,North,Vandalism,2,Evening,20,No,No
+105,2024-08-04,South,Cybercrime,2,Afternoon,25,No,Yes
+106,2024-07-28,Central,Vandalism,2,Afternoon,43,No,No
+107,2024-07-23,East,Vehicle Theft,2,Afternoon,32,No,No
+108,2024-04-30,Central,Theft,3,Afternoon,37,No,No
+109,2023-12-11,South,Vandalism,4,Afternoon,17,Yes,No
+110,2024-05-29,East,Assault,1,Evening,28,No,No
+111,2023-07-22,Central,Robbery,3,Afternoon,42,No,Yes
+112,2024-07-23,West,Fraud,3,Afternoon,42,Yes,No
+113,2024-02-10,North,Cybercrime,3,Evening,24,Yes,Yes
+114,2023-12-02,Central,Cybercrime,3,Morning,36,No,No
+115,2024-01-05,East,Burglary,1,Evening,65,No,Yes
+116,2024-02-20,South,Vandalism,2,Night,unknown,No,Yes
+117,2023-01-28,East,Vandalism,3,Evening,24,No,No
+118,2023-04-13,East,Assault,4,Night,32,No,No
+119,2023-06-29,South,Theft,1,Morning,35,No,No
+120,2023-03-25,West,Theft,3,Morning,32,Yes,Yes
+121,2023-11-17,North,VANDALISM ,4,Night,34,No,No
+122,2024-05-02,South,Robbery,3,Night,14,No,No
+123,2024-04-22,Central,Cybercrime,4,Night,21,No,No
+124,2023-12-10,East,Assault,2,Morning,,No,No
+125,2024-09-16,North,Cybercrime,3,Night,32,No,No
+126,2024-02-17,East,Assault,1,Afternoon,26,Yes,Yes
+127,2023-02-27,West,Vandalism,1,Afternoon,32,No,No
+128,2024-07-12,West,Theft,4,Afternoon,35,No,No
+129,invalid,West,Robbery,2,Night,46,No,No
+130,2024-04-08,Central,Vehicle Theft,2,Morning,33,No,No
+131,2024-02-17,Central,Cybercrime,1,Night,40,Yes,No
+132,2024-02-09,West,Vehicle Theft,1,Evening,26,Yes,No
+133,2023-03-08,North,Theft,3,Night,42,Yes,No
+134,2024-02-13,Central,Assault,2,Night,39,No,No
+135,invalid,North,Theft,3,Night,46,Yes,No
+136,2023-08-10,West,Theft,3,Afternoon,44,No,No
+137,2024-03-16,North,FRAUD ,3,Morning,42,No,No
+138,2023-01-23,Central,Vandalism,3,Evening,33,No,Yes
+139,2023-09-11,East,Vandalism,5,Afternoon,,No,No
+140,2023-11-15,Central,VEHICLE THEFT ,2,Morning,49,Yes,No
+141,2024-12-18,North,Vandalism,3,Afternoon,25,No,No
+142,2023-06-06,Central,Vehicle Theft,4,Afternoon,25,Yes,Yes
+143,2023-07-21,East,Theft,4,Morning,37,No,No
+144,2023-10-26,South,Burglary,1,Morning,40,Yes,No
+145,2024-12-25,West,Fraud,3,Night,22,No,Yes
+146,2024-09-14,,Vehicle Theft,4,Afternoon,33,No,No
+147,2023-01-26,North,Theft,4,Night,33,No,No
+148,2023-06-20,Central,Robbery,3,Night,5,No,No
+149,2024-08-22,North,Fraud,3,Morning,31,No,Yes
+150,2023-02-12,South,Theft,3,Night,,Yes,Yes
+151,2024-09-16,Central,Assault,3,Evening,32,No,No
+152,2023-07-25,South,Vehicle Theft,3,Evening,54,No,Yes
+153,2024-10-31,West,Fraud,3,Morning,17,No,No
+154,2023-08-03,East,Burglary,3,Afternoon,22,No,No
+155,2023-11-14,East,Vehicle Theft,2,Morning,5,No,Yes
+156,invalid,,Assault,4,Evening,27,No,No
+157,2023-04-03,East,Vehicle Theft,5,Night,28,No,No
+158,2024-02-11,East,Burglary,1,Evening,27,No,No
+159,2024-01-04,West,Fraud,3,Night,50,Yes,No
+160,2024-07-26,Central,Assault,2,Night,46,Yes,No
+161,2024-12-28,West,BURGLARY ,4,Evening,35,No,Yes
+162,2024-04-29,North,Vehicle Theft,3,Morning,29,Yes,Yes
+163,2023-10-26,East,THEFT ,4,Night,48,Yes,No
+164,2023-10-24,West,Theft,4,Afternoon,34,Yes,No
+165,2023-11-02,South,Assault,3,Morning,23,No,Yes
+166,2024-08-17,Central,Vandalism,4,Evening,10,Yes,Yes
+167,2023-08-23,North,Vehicle Theft,1,Night,unknown,Yes,No
+168,2023-05-02,South,Cybercrime,5,Afternoon,45,No,Yes
+169,2023-09-02,West,BURGLARY ,3,Evening,66,No,No
+170,2023-01-17,West,Assault,4,Afternoon,,No,No
+171,2023-03-19,South,Theft,2,Morning,23,No,No
+172,2023-03-07,West,Fraud,2,Morning,17,No,Yes
+173,2024-07-17,South,Cybercrime,3,Night,42,No,Yes
+174,2024-06-11,South,Vandalism,3,Night,9,No,No
+175,2024-05-23,West,Fraud,3,Morning,42,Yes,No
+176,2023-12-04,East,Assault,4,Afternoon,45,No,Yes
+177,2024-06-07,South,CYBERCRIME ,1,Afternoon,40,Yes,No
+178,2023-04-28,South,Robbery,4,Morning,31,Yes,No
+179,2024-10-19,East,Theft,3,Evening,42,No,Yes
+180,2024-01-01,East,Assault,3,Evening,unknown,Yes,No
+181,2024-11-15,South,Theft,1,Evening,23,Yes,Yes
+182,2023-04-22,Central,Theft,4,Afternoon,60,No,No
+183,2023-12-30,Central,Theft,1,Evening,29,No,Yes
+184,2024-05-23,Central,Assault,4,Morning,45,Yes,No
+185,2023-12-28,South,Fraud,1,Afternoon,5,Yes,Yes
+186,2023-11-22,East,Assault,3,Night,52,No,No
+187,2023-05-02,West,ASSAULT ,3,Night,55,No,No
+188,2023-10-06,North,CYBERCRIME ,4,Night,34,No,No
+189,2023-06-24,East,Vandalism,3,Night,42,No,No
+190,2023-08-09,East,Robbery,2,Evening,42,No,No
+191,2024-05-14,Central,Burglary,2,Night,25,No,Yes
+192,2024-04-05,North,Vehicle Theft,4,Evening,42,No,No
+193,2024-03-19,North,Burglary,4,Morning,23,No,Yes
+194,2023-09-22,West,BURGLARY ,3,Morning,25,No,No
+195,2024-12-01,West,Cybercrime,3,Morning,50,Yes,No
+196,2023-03-05,West,Robbery,1,Morning,48,No,No
+197,2023-09-08,South,Vandalism,3,Afternoon,24,No,No
+198,2023-03-28,South,Fraud,1,Night,24,Yes,No
+199,2023-09-05,North,Fraud,4,Night,25,No,Yes
+200,2024-12-03,East,Burglary,3,Evening,44,No,Yes
+201,2023-09-25,Central,Burglary,5,Morning,20,No,No
+202,2024-10-25,North,Burglary,2,Night,39,No,Yes
+203,2023-12-28,Central,Theft,3,Afternoon,44,No,Yes
+204,2024-05-25,South,Vehicle Theft,5,Morning,33,No,No
+205,2023-11-30,North,Burglary,4,Afternoon,unknown,No,No
+206,2023-07-14,Central,Fraud,2,Afternoon,30,Yes,No
+207,2024-07-11,North,Vandalism,3,Afternoon,31,No,No
+208,2024-12-08,West,Vandalism,3,Night,20,No,No
+209,2023-07-12,South,Assault,3,Night,48,Yes,Yes
+210,2024-07-22,West,Assault,2,Evening,23,No,No
+211,2023-07-10,West,Cybercrime,3,Morning,unknown,No,No
+212,2024-06-07,West,Fraud,1,Night,33,No,No
+213,2024-07-29,North,Vehicle Theft,3,Evening,19,No,No
+214,2023-11-25,West,Cybercrime,3,Afternoon,25,No,No
+215,2024-06-21,West,Vandalism,3,Evening,53,No,Yes
+216,2023-07-18,West,Theft,1,Evening,37,No,No
+217,2023-02-27,North,Fraud,4,Evening,,No,Yes
+218,2023-03-12,North,Theft,3,Morning,38,No,No
+219,2023-11-23,South,Fraud,2,Evening,32,No,Yes
+220,2024-10-20,West,Cybercrime,3,Morning,82,Yes,Yes
+221,2023-04-04,West,Robbery,1,Afternoon,38,No,No
+222,2023-11-29,South,Assault,2,Morning,29,No,No
+223,2024-05-28,Central,Theft,2,Night,54,Yes,No
+224,2023-05-28,South,Cybercrime,4,Afternoon,,No,Yes
+225,2024-06-10,East,Theft,2,Afternoon,35,No,No
+226,2023-08-12,South,Theft,4,Afternoon,62,No,Yes
+227,2024-08-13,North,Burglary,2,Night,32,No,Yes
+228,2024-02-27,North,Theft,3,Evening,10,No,No
+229,2024-02-04,Central,Assault,3,Night,28,No,Yes
+230,2023-05-10,North,Robbery,4,Afternoon,54,No,No
+231,2023-12-05,East,Burglary,2,Morning,39,No,Yes
+232,invalid,North,Theft,1,Evening,22,No,Yes
+233,2023-01-15,West,Theft,1,Afternoon,24,No,No
+234,2024-07-07,Central,Assault,2,Night,26,No,Yes
+235,2023-12-26,South,Theft,2,Night,39,No,No
+236,2024-06-09,South,Fraud,3,Evening,53,Yes,No
+237,2024-04-29,West,Theft,2,Night,49,No,Yes
+238,2023-11-12,West,Burglary,5,Evening,40,No,No
+239,2023-08-14,South,Assault,1,Afternoon,15,No,Yes
+240,2024-04-02,East,Assault,3,Evening,15,No,No
+241,2023-04-13,East,Theft,2,Morning,41,No,Yes
+242,2024-03-02,South,Theft,2,Night,15,No,No
+243,2023-03-11,Central,Vehicle Theft,3,Morning,31,Yes,No
+244,2024-04-19,South,Theft,1,Afternoon,38,No,No
+245,2024-04-03,North,Robbery,3,Evening,18,No,No
+246,2023-03-03,South,Robbery,5,Morning,20,No,Yes
+247,2024-07-06,East,Burglary,3,Morning,33,No,No
+248,2023-10-31,North,Assault,3,Evening,41,No,No
+249,2024-07-28,North,Vandalism,4,Morning,49,No,No
+250,2023-01-31,West,Vehicle Theft,3,Evening,42,No,No
+251,2023-05-12,North,Burglary,2,Afternoon,35,No,No
+252,2023-12-27,Central,Burglary,1,Afternoon,24,No,Yes
+253,2023-05-18,East,Burglary,4,Afternoon,19,No,No
+254,2023-08-29,East,Assault,3,Night,27,No,No
+255,2024-04-27,West,Fraud,2,Night,40,No,No
+256,2023-04-16,East,Burglary,3,Morning,39,No,Yes
+257,2024-05-09,West,Burglary,2,Night,5,Yes,No
+258,2023-03-17,South,Cybercrime,2,Evening,23,No,Yes
+259,2023-05-08,North,THEFT ,4,Evening,51,No,No
+260,2024-03-04,West,Assault,2,Night,35,No,No
+261,2024-08-02,North,Vandalism,4,Night,14,No,Yes
+262,2023-05-05,North,Theft,1,Night,67,Yes,No
+263,2023-08-07,West,Theft,2,Evening,34,No,Yes
+264,2024-11-06,West,Theft,5,Evening,39,No,No
+265,2024-12-23,,Cybercrime,4,Afternoon,40,No,No
+266,2024-02-29,East,Theft,3,Morning,29,No,Yes
+267,2023-11-23,West,Theft,2,Evening,24,No,No
+268,invalid,East,Theft,2,Morning,64,No,Yes
+269,2024-03-23,Central,Theft,3,Afternoon,48,No,No
+270,2024-03-07,East,Fraud,3,Morning,unknown,No,No
+271,2023-08-04,Central,Burglary,3,Afternoon,42,No,Yes
+272,2023-01-17,West,Fraud,3,Evening,20,No,No
+273,2023-04-21,Central,Fraud,3,Evening,52,No,No
+274,2024-11-30,West,Vehicle Theft,1,Evening,,Yes,No
+275,2023-11-02,Central,Theft,2,Morning,38,No,No
+276,2023-12-19,South,Vehicle Theft,4,Evening,11,No,No
+277,2023-12-07,North,Fraud,1,Afternoon,5,No,No
+278,2024-07-25,West,Theft,3,Night,38,Yes,Yes
+279,2023-02-17,North,Vandalism,2,Evening,23,No,No
+280,2023-03-02,East,Vehicle Theft,3,Evening,6,No,No
+281,2023-07-21,Central,Burglary,3,Evening,42,Yes,Yes
+282,2023-12-22,South,Cybercrime,5,Night,64,Yes,No
+283,2024-05-04,West,Assault,4,Night,53,Yes,Yes
+284,2023-12-25,West,Fraud,2,Evening,30,No,No
+285,2023-11-19,North,Cybercrime,4,Evening,,No,No
+286,2024-11-15,North,Assault,2,Morning,46,No,No
+287,2023-04-28,South,Vehicle Theft,2,Night,50,No,Yes
+288,2024-02-22,South,Burglary,3,Afternoon,29,No,No
+289,2024-01-31,South,Vandalism,2,Afternoon,34,No,No
+290,2023-12-12,Central,Fraud,4,Night,38,No,No
+291,2024-08-12,East,Theft,2,Night,42,Yes,No
+292,2023-07-14,North,Assault,2,Morning,32,No,No
+293,2024-11-27,North,Burglary,2,Morning,32,No,No
+294,2023-08-31,West,Theft,2,Morning,53,No,No
+295,2024-02-02,East,Theft,4,Evening,51,No,Yes
+296,2024-01-16,North,Assault,4,Morning,41,No,Yes
+297,2024-09-12,West,Theft,5,Night,58,No,No
+298,2023-11-17,North,Theft,5,Night,29,No,No
+299,2023-07-27,South,Vandalism,2,Evening,57,Yes,No
+300,2023-01-16,North,Vandalism,3,Evening,42,No,No
+301,2023-09-23,Central,Vandalism,2,Afternoon,80,No,No
+302,2024-08-26,South,Burglary,2,Morning,17,No,Yes
+303,2023-01-08,South,Vehicle Theft,2,Night,24,Yes,No
+304,2024-10-16,West,Fraud,2,Morning,40,No,No
+305,2024-02-01,North,Theft,2,Morning,,No,No
+306,invalid,West,Theft,3,Afternoon,61,No,No
+307,2023-08-09,East,Fraud,2,Morning,25,No,No
+308,2024-02-09,Central,Theft,4,Evening,47,No,No
+309,2023-08-19,East,Robbery,2,Night,50,No,No
+310,2023-03-21,South,Cybercrime,5,Night,44,No,No
+311,2024-05-01,North,Theft,3,Evening,21,No,No
+312,2024-05-05,South,Theft,3,Night,54,No,Yes
+313,2023-03-28,North,Cybercrime,2,Evening,,No,No
+314,2023-07-25,East,Fraud,5,Night,42,No,Yes
+315,2023-06-28,South,Theft,4,Evening,37,No,No
+316,2024-04-26,South,Vehicle Theft,3,Afternoon,37,No,No
+317,2024-06-17,North,Vehicle Theft,2,Night,,No,No
+318,2024-06-14,North,Robbery,3,Afternoon,,No,Yes
+319,2024-11-16,South,Fraud,2,Morning,34,Yes,No
+320,2024-07-15,South,Burglary,5,Afternoon,22,Yes,No
+321,2023-08-23,North,Theft,4,Afternoon,19,No,Yes
+322,2023-03-20,South,Fraud,3,Afternoon,23,No,No
+323,2024-03-24,North,Burglary,1,Evening,37,No,No
+324,2024-10-30,South,Fraud,2,Night,,No,No
+325,2024-12-12,Central,Vehicle Theft,4,Afternoon,37,No,Yes
+326,2023-06-18,South,Theft,4,Evening,41,No,No
+327,2023-06-22,East,Fraud,4,Afternoon,unknown,No,No
+328,2023-01-28,West,Burglary,1,Night,55,Yes,No
+329,2023-04-14,East,Vehicle Theft,3,Afternoon,30,No,Yes
+330,2024-02-10,East,Burglary,4,Morning,28,Yes,No
+331,2024-02-04,Central,Fraud,1,Evening,41,No,No
+332,2023-09-28,North,Robbery,3,Evening,8,No,Yes
+333,2023-08-15,,Assault,3,Night,23,No,Yes
+334,2024-08-28,West,Fraud,3,Evening,48,No,Yes
+335,2023-12-02,South,VANDALISM ,1,Night,10,No,No
+336,2024-08-13,West,Fraud,3,Afternoon,50,No,Yes
+337,invalid,North,Vandalism,3,Morning,55,No,No
+338,2023-08-20,Central,Cybercrime,3,Morning,29,No,No
+339,2023-05-28,Central,Assault,2,Morning,38,No,No
+340,2024-11-26,South,Robbery,3,Afternoon,50,No,No
+341,2024-04-08,East,Theft,3,Evening,27,No,No
+342,2023-08-01,North,VANDALISM ,3,Afternoon,46,No,Yes
+343,2024-03-29,East,Robbery,3,Evening,25,No,No
+344,2024-01-11,East,Assault,3,Evening,27,Yes,Yes
+345,2024-10-23,North,Theft,3,Evening,23,No,Yes
+346,2023-07-06,North,Vehicle Theft,1,Evening,39,No,No
+347,2024-12-24,East,Assault,4,Afternoon,50,No,Yes
+348,2024-11-14,East,Fraud,3,Afternoon,31,No,Yes
+349,2023-05-12,Central,Theft,3,Evening,16,No,No
+350,2023-05-01,North,Cybercrime,4,Evening,19,No,Yes
+351,2024-01-25,,Theft,1,Afternoon,40,No,Yes
+352,2023-02-02,South,Theft,1,Afternoon,60,No,No
+353,2023-08-07,Central,Vehicle Theft,3,Evening,40,No,No
+354,2023-11-14,West,Cybercrime,3,Evening,29,No,No
+355,2024-12-08,North,Theft,3,Morning,45,No,Yes
+356,2024-12-25,North,Assault,2,Evening,31,No,No
+357,2023-04-21,Central,Vandalism,4,Night,29,Yes,No
+358,2024-10-12,West,VEHICLE THEFT ,4,Morning,21,No,Yes
+359,2023-03-08,North,Assault,4,Night,54,No,Yes
+360,2024-06-30,West,Robbery,3,Afternoon,5,No,Yes
+361,2024-09-09,South,Vandalism,1,Evening,45,Yes,No
+362,2024-10-12,West,Vandalism,4,Evening,,No,Yes
+363,2023-06-13,Central,VANDALISM ,4,Morning,28,No,No
+364,2024-10-14,Central,Fraud,4,Night,58,No,No
+365,2023-03-26,West,Theft,2,Evening,24,Yes,Yes
+366,2024-01-14,West,Cybercrime,4,Night,24,No,No
+367,2023-12-09,South,Vehicle Theft,4,Afternoon,32,No,Yes
+368,2023-08-19,Central,Vandalism,5,Night,40,No,Yes
+369,2023-01-17,West,Theft,2,Night,28,No,No
+370,2024-07-17,North,Theft,3,Evening,,No,No
+371,2023-09-02,West,Vandalism,4,Afternoon,22,No,No
+372,2024-04-28,West,Theft,3,Evening,52,No,No
+373,2023-10-27,West,Cybercrime,2,Evening,35,No,Yes
+374,2023-09-30,East,Assault,3,Night,40,Yes,No
+375,2024-10-08,East,Vandalism,4,Evening,30,No,Yes
+376,2023-03-10,South,Vehicle Theft,3,Afternoon,25,Yes,No
+377,2024-06-21,Central,Assault,3,Morning,57,No,No
+378,2024-06-29,North,Burglary,3,Evening,,No,Yes
+379,2023-10-05,East,Fraud,5,Night,28,No,No
+380,2023-07-11,West,Fraud,2,Morning,49,No,No
+381,2023-01-04,South,Assault,2,Night,24,Yes,No
+382,2024-11-14,East,Fraud,3,Night,26,No,Yes
+383,2024-11-22,,Cybercrime,4,Morning,34,No,Yes
+384,2023-06-25,South,Assault,1,Morning,34,No,Yes
+385,2023-01-24,South,Theft,2,Evening,38,No,No
+386,2023-03-31,West,Assault,1,Evening,unknown,No,No
+387,2023-02-19,North,Assault,3,Morning,39,No,Yes
+388,2024-08-29,North,Theft,2,Night,5,No,No
+389,2024-10-13,North,Theft,3,Evening,39,No,No
+390,2023-04-22,Central,Fraud,4,Night,35,No,Yes
+391,2024-06-29,South,Burglary,2,Night,35,No,No
+392,2023-05-11,East,Cybercrime,3,Night,37,No,No
+393,2023-09-26,West,Burglary,3,Evening,34,Yes,No
+394,2024-03-13,West,Theft,4,Afternoon,33,No,No
+395,2024-06-09,Central,Vandalism,4,Evening,43,No,Yes
+396,2024-09-30,North,Vehicle Theft,2,Morning,26,No,No
+397,2023-02-02,North,Burglary,3,Evening,21,Yes,No
+398,2023-05-24,North,Theft,4,Morning,76,Yes,No
+399,2023-07-24,West,Theft,3,Evening,24,No,No
+400,2023-08-15,Central,Robbery,1,Morning,35,No,No
+401,2024-12-29,Central,Assault,4,Afternoon,13,No,No
+402,2024-07-21,West,Burglary,2,Afternoon,36,No,Yes
+403,2023-08-22,West,Theft,5,Evening,21,No,Yes
+404,2024-12-10,North,Robbery,4,Night,28,No,No
+405,2023-12-31,North,Cybercrime,3,Morning,,No,No
+406,2024-01-01,South,Fraud,3,Night,41,No,No
+407,2023-11-13,South,Robbery,3,Night,42,No,No
+408,2023-04-16,West,Theft,4,Afternoon,9,Yes,Yes
+409,2024-11-13,South,Burglary,3,Evening,60,No,Yes
+410,2023-01-11,Central,BURGLARY ,3,Evening,17,No,No
+411,2023-05-08,South,Vandalism,4,Afternoon,55,Yes,Yes
+412,2023-06-17,South,Vehicle Theft,2,Evening,48,No,No
+413,2023-07-23,South,Cybercrime,2,Morning,42,No,No
+414,2023-04-07,South,Cybercrime,2,Night,22,Yes,No
+415,2023-01-14,West,Cybercrime,2,Night,36,No,No
+416,2024-05-09,West,CYBERCRIME ,1,Night,27,No,No
+417,invalid,North,Theft,4,Evening,34,Yes,No
+418,2023-03-30,North,Theft,5,Evening,31,No,Yes
+419,2023-08-05,East,Burglary,5,Night,5,Yes,No
+420,2024-01-05,South,Robbery,1,Afternoon,50,Yes,No
+421,2024-11-08,South,Theft,4,Morning,33,No,Yes
+422,invalid,Central,Vehicle Theft,5,Evening,,Yes,No
+423,2024-07-13,North,Fraud,2,Afternoon,26,No,No
+424,2024-02-29,East,Robbery,3,Afternoon,39,No,Yes
+425,2023-11-01,West,Theft,1,Morning,21,Yes,No
+426,2023-05-26,East,Burglary,3,Evening,5,No,No
+427,2024-09-22,North,Theft,2,Afternoon,40,Yes,No
+428,2024-08-10,Central,Vehicle Theft,3,Afternoon,41,No,No
+429,2023-01-19,Central,Fraud,1,Morning,31,Yes,No
+430,2024-06-06,North,Vandalism,4,Afternoon,18,No,No
+431,2023-03-03,South,Burglary,4,Night,35,No,No
+432,2024-06-23,West,Assault,2,Afternoon,13,No,Yes
+433,2024-08-25,West,Assault,2,Evening,20,Yes,Yes
+434,2023-04-06,,Vandalism,1,Night,23,No,No
+435,2023-11-13,East,Vandalism,3,Afternoon,46,No,No
+436,2023-04-01,North,THEFT ,2,Night,29,No,Yes
+437,2024-02-19,Central,CYBERCRIME ,1,Evening,28,No,Yes
+438,2024-11-08,South,Theft,3,Evening,61,Yes,No
+439,2023-03-01,Central,Vehicle Theft,3,Morning,39,Yes,No
+440,2023-10-18,North,Theft,2,Morning,,No,No
+441,2024-12-11,South,Burglary,2,Night,29,No,No
+442,2023-08-08,North,Vehicle Theft,4,Night,26,No,No
+443,2023-04-07,South,Theft,4,Night,5,No,No
+444,2023-12-23,South,Assault,3,Night,48,No,Yes
+445,2024-01-07,East,Assault,4,Morning,40,Yes,No
+446,2024-04-28,Central,Burglary,2,Night,31,No,Yes
+447,2023-08-18,Central,Vandalism,3,Evening,32,No,No
+448,2024-11-28,South,Vehicle Theft,3,Night,44,No,Yes
+449,2024-01-16,North,Vehicle Theft,2,Morning,12,No,No
+450,2023-07-29,East,Burglary,3,Afternoon,26,No,No
+451,2024-12-02,Central,Robbery,2,Night,18,No,Yes
+452,2024-11-06,South,Burglary,4,Night,59,No,No
+453,2023-12-31,West,Burglary,4,Evening,46,No,Yes
+454,2023-01-19,Central,Theft,1,Afternoon,5,No,No
+455,2024-03-11,North,Cybercrime,4,Afternoon,13,No,No
+456,2024-02-10,West,Vehicle Theft,1,Night,32,Yes,No
+457,invalid,South,Vandalism,2,Evening,27,No,No
+458,2024-04-07,Central,ROBBERY ,4,Evening,15,Yes,No
+459,2024-09-05,North,Robbery,3,Evening,61,No,Yes
+460,2023-03-19,East,Robbery,1,Evening,38,Yes,No
+461,2024-06-12,West,Robbery,2,Evening,41,No,No
+462,2023-04-13,North,Assault,4,Evening,24,No,No
+463,2024-06-30,South,Theft,1,Night,44,No,Yes
+464,2023-11-02,East,Theft,4,Night,29,Yes,No
+465,2023-01-05,Central,Cybercrime,3,Night,30,No,Yes
+466,2024-12-06,North,Robbery,2,Evening,43,No,No
+467,2023-05-02,East,Cybercrime,2,Evening,11,No,No
+468,2024-03-11,Central,Theft,2,Night,56,Yes,No
+469,2023-05-13,East,Robbery,4,Night,37,No,Yes
+470,2024-11-12,South,Theft,4,Evening,52,No,Yes
+471,2024-06-22,West,Burglary,1,Evening,19,No,No
+472,2024-08-10,Central,Theft,3,Night,21,Yes,Yes
+473,2023-11-12,West,Theft,2,Evening,,No,No
+474,2023-12-08,North,Cybercrime,4,Night,38,Yes,No
+475,2024-04-08,Central,Burglary,2,Afternoon,35,No,No
+476,2024-07-26,East,Fraud,5,Evening,27,Yes,Yes
+477,2024-09-10,South,Assault,3,Evening,20,No,Yes
+478,2023-01-14,West,Assault,2,Morning,16,No,No
+479,2024-04-29,Central,Robbery,2,Night,unknown,No,No
+480,2023-03-21,Central,Theft,2,Evening,27,No,Yes
+481,2023-07-30,South,Cybercrime,2,Morning,24,No,Yes
+482,2024-08-28,West,Vehicle Theft,3,Night,56,No,Yes
+483,2023-07-02,South,Vandalism,2,Night,33,No,No
+484,2024-08-04,East,ASSAULT ,1,Night,52,No,Yes
+485,invalid,West,Theft,3,Afternoon,27,No,Yes
+486,2023-06-19,West,Cybercrime,1,Night,37,No,No
+487,2023-09-01,South,Assault,2,Evening,33,No,Yes
+488,2024-01-23,East,Theft,2,Evening,10,No,Yes
+489,2024-07-12,South,Assault,2,Morning,54,No,No
+490,2024-03-18,East,Vandalism,5,Evening,32,No,No
+491,2024-11-12,South,Fraud,3,Night,44,No,Yes
+492,2024-09-25,South,Vandalism,3,Evening,23,No,No
+493,2024-07-03,South,Vandalism,1,Evening,32,No,Yes
+494,2024-03-16,East,Theft,2,Night,22,No,Yes
+495,2023-07-31,East,Cybercrime,3,Evening,51,No,No
+496,2023-10-29,West,Assault,2,Afternoon,,No,No
+497,2023-03-28,East,Fraud,4,Night,39,Yes,No
+498,2023-10-01,Central,Theft,2,Night,53,No,No
+499,2024-11-07,South,CYBERCRIME ,3,Night,50,No,Yes
+500,2023-11-07,North,Burglary,2,Night,45,No,No
+501,2023-03-25,Central,Theft,3,Night,14,No,No
+502,2024-04-20,Central,Assault,2,Night,24,No,Yes
+503,2024-12-03,South,Theft,3,Evening,20,No,No
+504,2024-09-25,West,Theft,3,Afternoon,44,No,Yes
+505,2023-07-20,South,Fraud,2,Evening,36,No,No
+506,2023-11-28,South,Assault,4,Night,15,No,No
+507,2024-01-23,Central,Cybercrime,3,Evening,31,No,Yes
+508,2023-06-30,East,Burglary,3,Night,13,No,No
+509,2023-07-16,Central,Vandalism,3,Morning,33,Yes,Yes
+510,2023-06-22,West,Assault,4,Afternoon,11,No,No
+511,2024-12-27,West,Fraud,3,Evening,41,Yes,Yes
+512,2024-06-28,West,Fraud,3,Evening,39,No,Yes
+513,2024-09-05,North,Assault,3,Morning,61,No,No
+514,2024-08-19,Central,Cybercrime,5,Afternoon,46,No,No
+515,2024-12-01,North,Assault,2,Night,28,No,Yes
+516,2023-03-18,East,Theft,4,Evening,45,No,No
+517,2024-10-05,North,Fraud,1,Morning,14,Yes,Yes
+518,2023-02-18,West,Vehicle Theft,3,Morning,21,No,No
+519,2023-12-14,Central,Theft,5,Evening,39,No,No
+520,2024-03-09,Central,Assault,4,Afternoon,5,Yes,Yes
+521,2023-09-19,North,Vehicle Theft,3,Night,33,Yes,No
+522,2023-04-17,East,Vandalism,2,Night,,No,No
+523,2023-05-21,East,Cybercrime,3,Afternoon,35,No,No
+524,2024-08-25,North,Robbery,3,Evening,19,No,No
+525,2023-08-21,East,Fraud,2,Afternoon,40,Yes,No
+526,2023-08-15,East,Burglary,3,Afternoon,34,No,No
+527,2024-11-05,South,Cybercrime,3,Night,54,No,No
+528,2023-04-16,South,ASSAULT ,2,Evening,34,Yes,No
+529,2024-10-30,,Vandalism,2,Night,23,Yes,No
+530,2024-11-03,North,Assault,2,Afternoon,31,No,No
+531,2024-03-12,South,Fraud,3,Afternoon,15,No,No
+532,2023-05-01,Central,Vandalism,4,Evening,40,No,No
+533,2023-04-24,South,Robbery,3,Evening,42,Yes,No
+534,2023-07-27,Central,Cybercrime,4,Night,69,No,No
+535,2024-02-26,East,Assault,3,Morning,25,No,No
+536,2023-04-23,Central,Fraud,3,Night,30,No,No
+537,2023-11-29,Central,Assault,3,Night,unknown,No,No
+538,2023-03-26,East,Assault,3,Evening,37,No,No
+539,2024-01-30,North,Assault,2,Afternoon,39,No,No
+540,2023-01-16,North,Theft,5,Evening,33,No,No
+541,2024-06-01,North,THEFT ,3,Afternoon,49,No,Yes
+542,2023-02-10,North,Fraud,2,Night,25,No,No
+543,2023-05-23,East,Fraud,3,Evening,48,No,Yes
+544,2023-05-08,East,Fraud,3,Night,42,No,Yes
+545,2024-08-29,North,Theft,1,Evening,34,No,No
+546,2023-02-08,East,Burglary,4,Evening,30,No,No
+547,2023-11-10,East,Theft,3,Night,68,No,No
+548,2024-03-07,South,Vandalism,2,Evening,23,No,Yes
+549,2024-01-12,South,Vehicle Theft,4,Night,38,No,No
+550,2024-05-11,West,Burglary,4,Afternoon,23,No,No
+551,2024-08-09,South,Fraud,2,Night,59,Yes,No
+552,2023-10-15,North,Theft,5,Night,46,No,No
+553,2024-08-27,South,Burglary,4,Night,25,No,Yes
+554,2023-08-21,West,THEFT ,3,Evening,41,No,Yes
+555,2024-12-19,East,Burglary,5,Night,38,No,Yes
+556,2024-01-04,,FRAUD ,3,Afternoon,27,No,Yes
+557,2024-06-21,South,Cybercrime,3,Night,45,No,No
+558,2024-09-30,,Theft,2,Morning,39,No,Yes
+559,2024-08-01,North,Robbery,4,Afternoon,37,Yes,Yes
+560,2024-09-13,West,Vandalism,4,Evening,33,No,Yes
+561,invalid,West,Cybercrime,3,Afternoon,40,No,Yes
+562,2023-02-01,West,Fraud,2,Afternoon,37,No,No
+563,2023-12-26,Central,Burglary,3,Night,35,No,Yes
+564,2023-05-13,South,Fraud,3,Afternoon,25,Yes,No
+565,2024-10-11,South,Burglary,2,Night,58,No,Yes
+566,2023-06-22,East,Cybercrime,1,Morning,19,No,Yes
+567,2023-06-16,West,Assault,4,Night,40,No,Yes
+568,2023-07-02,North,Fraud,1,Night,30,Yes,No
+569,2024-04-14,South,THEFT ,3,Evening,59,No,Yes
+570,2024-02-21,East,Assault,2,Night,21,No,No
+571,2024-11-23,East,Vehicle Theft,4,Night,24,No,Yes
+572,2023-10-31,East,Fraud,2,Night,20,No,No
+573,2023-07-26,North,Assault,4,Afternoon,39,No,Yes
+574,2023-02-05,West,Cybercrime,3,Evening,unknown,No,No
+575,2023-01-06,Central,Vehicle Theft,3,Night,27,No,No
+576,2023-09-30,South,Burglary,4,Afternoon,5,No,Yes
+577,2024-11-06,East,Robbery,2,Night,37,Yes,Yes
+578,2024-01-18,Central,Robbery,4,Afternoon,27,No,No
+579,2024-10-14,,Fraud,2,Night,13,No,Yes
+580,2023-03-16,South,Burglary,3,Morning,,No,Yes
+581,2023-03-10,East,Burglary,4,Morning,16,No,No
+582,2024-08-31,Central,Cybercrime,4,Night,45,Yes,Yes
+583,2023-03-19,North,Cybercrime,5,Night,24,No,No
+584,2023-02-07,North,Vehicle Theft,2,Night,56,No,No
+585,2023-10-22,East,Cybercrime,1,Night,44,No,No
+586,2024-11-06,,Vandalism,2,Evening,20,Yes,Yes
+587,2024-05-18,South,Vandalism,4,Afternoon,21,No,No
+588,2023-03-14,East,Vandalism,4,Morning,42,No,No
+589,2024-09-03,East,Robbery,3,Evening,30,Yes,Yes
+590,2024-09-07,Central,Assault,2,Afternoon,32,No,No
+591,2024-08-07,West,Burglary,4,Night,52,Yes,No
+592,2024-10-20,Central,Fraud,2,Morning,24,Yes,No
+593,2023-06-25,Central,Burglary,4,Morning,35,No,Yes
+594,2024-12-16,Central,Burglary,5,Afternoon,47,No,Yes
+595,2023-08-23,,Fraud,3,Afternoon,45,No,No
+596,2024-08-08,West,Assault,4,Afternoon,32,Yes,No
+597,2024-02-27,North,Theft,2,Evening,30,No,No
+598,2024-07-23,East,Vehicle Theft,1,Afternoon,10,No,Yes
+599,2024-04-03,South,Vehicle Theft,2,Evening,19,No,No
+600,2024-04-14,Central,Theft,2,Night,38,No,Yes
+601,2024-03-25,South,Theft,1,Evening,32,No,Yes
+602,invalid,Central,Burglary,5,Evening,35,No,No
+603,2024-06-23,South,Vandalism,3,Afternoon,49,No,Yes
+604,2023-04-09,South,Vehicle Theft,3,Afternoon,17,No,Yes
+605,2024-08-26,South,Theft,3,Afternoon,31,Yes,Yes
+606,2024-01-27,North,Vandalism,3,Night,37,No,No
+607,2023-08-24,East,Theft,4,Evening,24,No,Yes
+608,2024-01-11,South,Assault,3,Afternoon,54,No,No
+609,2024-12-06,North,Cybercrime,4,Evening,47,No,No
+610,2024-09-18,South,Theft,3,Night,38,No,No
+611,2024-08-31,Central,Theft,3,Evening,59,No,No
+612,2023-12-04,West,Assault,1,Evening,13,No,No
+613,2024-07-26,East,Fraud,1,Night,34,No,No
+614,2023-10-09,North,Cybercrime,3,Evening,39,No,No
+615,2024-05-15,East,Cybercrime,3,Evening,21,No,No
+616,2024-04-11,East,Theft,2,Afternoon,38,Yes,No
+617,2023-07-02,East,Theft,3,Morning,19,No,No
+618,2023-07-14,Central,Vandalism,3,Night,44,No,Yes
+619,2023-02-14,West,Burglary,1,Evening,49,Yes,No
+620,2023-04-13,West,Vehicle Theft,2,Evening,38,No,Yes
+621,2023-11-13,West,Fraud,3,Evening,8,Yes,No
+622,2023-12-15,West,Theft,3,Morning,20,No,Yes
+623,2023-05-01,West,Vehicle Theft,2,Night,42,No,No
+624,2023-11-01,East,Theft,3,Afternoon,unknown,No,No
+625,2024-03-17,Central,Assault,4,Night,5,No,No
+626,2023-06-19,South,Robbery,4,Evening,51,No,Yes
+627,2023-09-04,North,Robbery,3,Afternoon,36,No,No
+628,2023-09-26,North,Fraud,2,Morning,23,No,No
+629,2024-01-04,,Fraud,2,Night,48,No,Yes
+630,2023-09-25,West,Cybercrime,4,Afternoon,25,No,No
+631,2024-06-21,South,Cybercrime,3,Morning,24,No,No
+632,2023-08-28,East,Robbery,4,Night,39,No,No
+633,2023-11-13,Central,Theft,3,Afternoon,59,No,Yes
+634,2023-10-05,North,Vandalism,4,Afternoon,57,Yes,No
+635,2023-05-14,West,Cybercrime,3,Afternoon,39,No,No
+636,2024-05-15,South,Burglary,4,Night,40,No,Yes
+637,2023-06-21,South,Assault,4,Afternoon,45,No,No
+638,2023-08-05,South,Assault,2,Afternoon,16,No,No
+639,2024-08-01,North,Theft,1,Afternoon,43,No,No
+640,2024-11-23,West,Fraud,5,Afternoon,24,Yes,No
+641,2024-05-04,East,Assault,3,Afternoon,38,No,No
+642,2024-10-30,East,Vandalism,1,Morning,31,No,Yes
+643,2024-09-15,North,Vehicle Theft,2,Afternoon,41,Yes,No
+644,2023-12-18,East,Vehicle Theft,4,Evening,36,Yes,No
+645,2024-07-16,West,Assault,3,Night,5,No,No
+646,2023-08-28,East,Burglary,2,Morning,37,No,No
+647,2023-12-03,South,VANDALISM ,5,Afternoon,43,No,No
+648,2024-01-26,North,VEHICLE THEFT ,2,Night,40,No,No
+649,2024-12-02,South,Robbery,2,Night,33,Yes,Yes
+650,2024-09-11,North,Vehicle Theft,3,Evening,57,No,No
+651,2023-12-24,East,Theft,3,Afternoon,38,No,No
+652,2024-04-21,Central,Vehicle Theft,4,Evening,40,No,No
+653,invalid,Central,Theft,4,Afternoon,49,No,Yes
+654,2024-08-10,East,Theft,3,Morning,39,Yes,Yes
+655,2024-02-08,North,Robbery,4,Afternoon,21,No,Yes
+656,2024-01-24,South,Theft,3,Evening,5,No,No
+657,2024-07-13,South,Theft,3,Afternoon,27,Yes,No
+658,2024-04-07,South,Theft,3,Evening,45,No,Yes
+659,2023-02-22,East,Assault,3,Afternoon,29,Yes,No
+660,2023-07-30,North,Vandalism,4,Afternoon,45,Yes,No
+661,2023-05-10,East,Theft,4,Night,36,No,Yes
+662,2024-06-20,North,Fraud,3,Night,52,No,No
+663,2023-01-26,North,Vehicle Theft,2,Afternoon,30,No,No
+664,2023-05-28,South,Theft,3,Evening,41,No,Yes
+665,2024-03-12,West,Theft,3,Afternoon,41,No,No
+666,2024-05-22,North,Vehicle Theft,3,Morning,55,Yes,No
+667,2024-01-03,South,Vehicle Theft,5,Night,10,No,Yes
+668,2024-09-20,Central,Robbery,2,Afternoon,28,No,Yes
+669,2024-11-01,Central,Vehicle Theft,3,Evening,46,No,No
+670,invalid,East,Theft,4,Evening,56,No,Yes
+671,2024-11-26,East,Assault,3,Afternoon,37,No,No
+672,2024-03-24,North,Vandalism,5,Morning,30,Yes,No
+673,2024-04-09,East,Burglary,3,Afternoon,45,No,No
+674,2023-03-11,,Vandalism,3,Night,46,No,No
+675,2024-03-29,North,Robbery,2,Evening,29,No,No
+676,2024-06-13,South,Vandalism,3,Afternoon,39,Yes,No
+677,2024-02-28,North,Assault,3,Morning,51,Yes,No
+678,2023-03-03,West,Assault,4,Evening,60,No,No
+679,2024-01-17,South,Theft,3,Morning,44,Yes,No
+680,2024-11-14,North,Theft,4,Evening,35,Yes,No
+681,2024-06-12,South,Vandalism,3,Night,33,No,Yes
+682,2023-04-11,East,Theft,3,Evening,42,No,No
+683,2024-12-01,North,Theft,5,Afternoon,32,No,No
+684,2024-11-30,West,Theft,3,Morning,37,No,Yes
+685,2023-05-04,South,Theft,2,Morning,19,No,Yes
+686,2024-08-07,East,Vehicle Theft,2,Evening,52,No,No
+687,2023-10-24,West,Assault,2,Night,18,No,No
+688,2024-03-09,South,Cybercrime,4,Afternoon,28,No,No
+689,2023-11-21,Central,Theft,3,Evening,35,No,No
+690,2024-07-25,East,Fraud,3,Evening,62,No,No
+691,2024-12-28,Central,Assault,3,Morning,28,No,No
+692,2024-08-03,South,Assault,4,Afternoon,25,Yes,Yes
+693,2024-11-10,West,Vehicle Theft,2,Afternoon,26,No,No
+694,2024-11-21,South,Cybercrime,2,Evening,57,No,Yes
+695,2023-03-07,East,Vehicle Theft,3,Evening,5,No,No
+696,2023-07-04,South,Theft,4,Night,20,No,No
+697,2024-06-10,North,Burglary,3,Night,72,No,Yes
+698,2024-03-06,,Fraud,2,Night,42,No,No
+699,2023-02-06,South,Burglary,4,Night,19,No,No
+700,2023-03-11,Central,VANDALISM ,2,Night,33,No,Yes
+701,2024-01-15,South,Fraud,2,Night,35,No,Yes
+702,2024-03-25,South,Robbery,2,Night,46,No,Yes
+703,2023-05-03,West,Vehicle Theft,4,Night,60,Yes,Yes
+704,2023-05-06,Central,Vandalism,4,Night,39,No,No
+705,2023-04-05,West,Theft,4,Night,26,No,No
+706,2024-02-17,South,THEFT ,4,Evening,45,No,No
+707,2023-01-06,East,Fraud,5,Evening,24,No,No
+708,invalid,South,Robbery,1,Evening,20,Yes,Yes
+709,2023-12-14,North,Burglary,2,Night,9,No,Yes
+710,2023-12-07,West,Assault,2,Evening,12,No,No
+711,2024-05-10,North,Vandalism,2,Night,21,No,No
+712,2024-01-17,Central,Vehicle Theft,2,Night,unknown,Yes,No
+713,2024-06-15,East,Fraud,3,Night,38,No,Yes
+714,2024-07-11,East,Assault,2,Afternoon,17,Yes,No
+715,2024-11-02,West,BURGLARY ,3,Night,5,No,No
+716,2024-08-06,South,Robbery,3,Night,19,No,No
+717,2024-01-13,Central,Burglary,4,Night,27,Yes,Yes
+718,2023-12-26,Central,Fraud,4,Night,26,Yes,Yes
+719,2023-06-22,South,Fraud,4,Evening,55,No,No
+720,2024-03-13,North,Theft,3,Evening,25,No,No
+721,2023-04-12,West,Theft,5,Afternoon,unknown,No,No
+722,2024-11-10,Central,Theft,3,Night,34,No,Yes
+723,2024-09-08,West,Vehicle Theft,1,Afternoon,33,No,No
+724,2023-03-29,North,Fraud,2,Night,22,No,No
+725,2024-07-27,Central,Theft,1,Night,33,No,No
+726,2023-03-27,North,Vehicle Theft,3,Evening,23,No,No
+727,2024-06-10,Central,Assault,3,Afternoon,36,No,No
+728,2023-03-06,South,Assault,2,Afternoon,31,No,Yes
+729,2023-12-23,North,Cybercrime,5,Night,21,No,No
+730,2024-04-25,South,Theft,4,Evening,48,No,No
+731,2024-06-16,South,Theft,4,Morning,40,No,No
+732,2023-11-02,Central,FRAUD ,2,Night,28,No,No
+733,2024-11-03,Central,Theft,2,Afternoon,36,Yes,No
+734,2024-07-19,Central,Fraud,3,Night,33,No,No
+735,2023-06-02,Central,Theft,3,Afternoon,22,No,No
+736,2024-05-04,Central,Theft,1,Afternoon,35,No,No
+737,2024-06-17,North,Theft,3,Morning,25,Yes,No
+738,2023-09-01,South,Assault,3,Evening,unknown,No,No
+739,2024-06-22,North,Theft,3,Evening,11,No,No
+740,2024-10-17,North,Theft,2,Night,29,No,No
+741,2024-08-19,South,Vehicle Theft,2,Evening,42,No,Yes
+742,2024-07-10,South,Burglary,3,Afternoon,24,No,No
+743,2024-04-08,North,Assault,3,Afternoon,69,No,No
+744,2023-07-17,North,Theft,4,Afternoon,46,No,No
+745,2024-08-03,South,Assault,4,Night,52,No,No
+746,2023-09-23,Central,Burglary,3,Afternoon,45,No,No
+747,2024-01-24,South,Fraud,2,Night,unknown,No,No
+748,2023-08-18,West,Theft,3,Afternoon,23,No,No
+749,2023-08-17,North,Vehicle Theft,4,Morning,5,No,Yes
+750,2023-04-26,Central,Cybercrime,3,Afternoon,28,Yes,No
+751,2024-12-02,East,Theft,4,Morning,42,Yes,No
+752,2023-04-18,Central,Theft,4,Night,36,No,No
+753,2023-03-04,Central,Theft,4,Evening,38,No,No
+754,2024-11-14,Central,Fraud,5,Afternoon,52,No,No
+755,2024-02-10,West,Theft,2,Evening,39,No,Yes
+756,2023-11-16,West,Vehicle Theft,3,Evening,45,No,No
+757,2024-06-22,South,Vandalism,3,Night,21,No,Yes
+758,2023-10-07,East,Vehicle Theft,3,Night,19,No,No
+759,2023-04-04,East,Robbery,2,Evening,57,No,No
+760,2024-06-16,East,Cybercrime,1,Night,35,No,No
+761,2023-05-09,South,Theft,3,Night,25,No,No
+762,2024-02-08,West,Assault,2,Evening,25,No,No
+763,2024-11-23,East,Burglary,3,Night,25,No,No
+764,2024-11-14,Central,Cybercrime,2,Morning,24,No,No
+765,2023-09-21,North,Fraud,2,Night,16,No,No
+766,2024-07-23,West,Vehicle Theft,3,Night,13,Yes,No
+767,2024-03-23,South,Theft,3,Morning,31,No,No
+768,2023-12-16,North,Cybercrime,4,Night,26,No,Yes
+769,2023-04-13,West,Robbery,5,Night,50,Yes,Yes
+770,2023-10-02,East,Robbery,3,Afternoon,38,No,Yes
+771,2024-04-20,South,Cybercrime,4,Evening,38,No,Yes
+772,2024-12-21,South,Assault,2,Night,24,No,No
+773,2023-01-04,Central,Assault,2,Night,32,No,Yes
+774,2024-06-07,,Fraud,5,Morning,39,No,No
+775,2024-09-09,South,THEFT ,2,Afternoon,44,No,Yes
+776,2024-11-25,West,Burglary,2,Evening,33,No,Yes
+777,2023-11-06,North,Theft,3,Afternoon,49,No,No
+778,2023-03-28,,Theft,3,Afternoon,34,No,No
+779,2023-07-17,South,VEHICLE THEFT ,2,Morning,45,No,No
+780,2024-09-12,West,Fraud,3,Afternoon,unknown,No,No
+781,2024-10-02,South,Assault,4,Evening,9,Yes,Yes
+782,2024-04-10,North,Assault,2,Evening,38,No,No
+783,2023-03-31,East,Assault,1,Evening,44,Yes,No
+784,2023-03-31,East,Fraud,4,Night,42,No,Yes
+785,2023-12-16,North,Cybercrime,4,Evening,40,No,No
+786,2024-03-05,West,Cybercrime,2,Afternoon,29,No,No
+787,2023-01-24,South,Assault,1,Morning,23,No,No
+788,2024-05-15,Central,Burglary,2,Afternoon,42,No,No
+789,2024-02-02,South,Assault,3,Afternoon,40,No,No
+790,2023-01-09,West,Fraud,4,Afternoon,26,No,Yes
+791,2023-03-11,North,Assault,2,Morning,50,No,No
+792,2023-11-28,South,Fraud,3,Afternoon,22,No,No
+793,2024-06-11,East,Robbery,4,Evening,26,Yes,Yes
+794,2024-08-25,East,Burglary,1,Evening,57,No,Yes
+795,2023-11-11,West,Assault,4,Night,46,No,No
+796,2023-08-04,Central,Assault,2,Night,29,No,No
+797,2024-12-07,South,Theft,3,Evening,38,No,No
+798,2023-12-01,South,Theft,3,Morning,36,No,No
+799,2023-08-19,Central,Vandalism,4,Evening,5,No,No
+800,2023-11-19,East,Assault,4,Morning,21,No,No
+801,invalid,Central,Theft,1,Evening,33,No,Yes
+802,2023-08-09,South,FRAUD ,2,Afternoon,29,No,No
+803,2024-01-12,North,Vandalism,3,Evening,37,No,Yes
+804,2024-11-01,,Burglary,3,Afternoon,50,No,Yes
+805,2024-06-22,,Vehicle Theft,4,Evening,29,No,No
+806,2024-07-24,North,Cybercrime,4,Night,19,Yes,Yes
+807,2024-02-02,North,Fraud,4,Night,39,No,No
+808,2023-03-22,West,Fraud,3,Evening,29,No,No
+809,2023-10-13,West,Theft,1,Evening,32,No,No
+810,2024-12-28,Central,Cybercrime,2,Morning,30,Yes,No
+811,2023-02-02,North,Assault,3,Night,65,No,No
+812,2024-10-03,East,Cybercrime,2,Evening,5,Yes,Yes
+813,2024-05-14,East,Fraud,4,Afternoon,29,No,Yes
+814,2023-07-27,West,Theft,4,Afternoon,34,No,Yes
+815,2024-07-21,South,Theft,3,Night,23,No,Yes
+816,2024-09-02,Central,Fraud,1,Evening,47,No,Yes
+817,2023-02-01,West,Fraud,2,Evening,45,No,Yes
+818,2023-03-19,Central,Theft,5,Evening,33,No,Yes
+819,2024-04-30,Central,Vandalism,2,Evening,30,Yes,No
+820,2024-12-30,East,Vehicle Theft,1,Evening,32,No,Yes
+821,2023-01-18,East,Robbery,4,Afternoon,33,No,Yes
+822,2024-04-30,Central,Assault,3,Evening,33,No,No
+823,2023-04-10,Central,Theft,4,Evening,31,No,No
+824,2024-04-19,South,VANDALISM ,3,Morning,38,No,No
+825,2024-03-31,North,Burglary,4,Night,45,No,Yes
+826,2023-03-08,East,Vehicle Theft,3,Afternoon,17,Yes,No
+827,2024-05-11,South,Assault,4,Evening,19,No,No
+828,2024-10-16,South,Fraud,5,Evening,10,No,No
+829,2024-09-22,,Burglary,4,Evening,46,No,No
+830,2023-01-22,North,Theft,1,Evening,38,Yes,No
+831,2023-06-29,North,Vandalism,3,Night,41,Yes,No
+832,2023-06-25,East,ROBBERY ,4,Evening,14,Yes,Yes
+833,2023-11-27,South,Robbery,4,Night,59,No,No
+834,2023-04-15,South,Cybercrime,3,Night,25,No,Yes
+835,2024-09-15,South,CYBERCRIME ,4,Afternoon,36,Yes,Yes
+836,2024-07-21,North,Vehicle Theft,4,Afternoon,46,No,No
+837,2024-08-13,West,Theft,5,Evening,20,No,Yes
+838,2023-05-25,South,Fraud,2,Afternoon,26,No,Yes
+839,2023-01-11,East,Vehicle Theft,2,Afternoon,37,No,No
+840,2024-10-26,West,Assault,3,Afternoon,74,No,No
+841,2023-07-30,West,Theft,2,Evening,38,No,No
+842,2024-04-24,East,Vehicle Theft,2,Afternoon,56,No,No
+843,2024-10-25,East,Robbery,1,Night,51,Yes,No
+844,2023-01-27,South,Fraud,3,Evening,39,No,No
+845,2023-01-04,East,Cybercrime,3,Night,20,Yes,Yes
+846,2023-01-04,North,Fraud,2,Morning,49,No,No
+847,2023-04-25,East,Assault,5,Evening,,Yes,No
+848,2023-02-07,Central,Assault,3,Morning,56,No,No
+849,2024-08-21,West,Assault,4,Evening,37,No,Yes
+850,2024-03-18,North,Theft,3,Afternoon,5,No,Yes
+851,2024-12-16,East,Vandalism,4,Night,29,No,Yes
+852,2024-08-08,Central,Vehicle Theft,3,Afternoon,43,Yes,Yes
+853,2024-12-04,Central,Burglary,5,Evening,31,No,Yes
+854,2023-06-24,West,Burglary,3,Afternoon,44,Yes,No
+855,2023-07-30,West,Vehicle Theft,4,Evening,22,No,Yes
+856,2024-09-12,North,Theft,3,Evening,16,No,No
+857,2023-06-28,Central,Robbery,3,Afternoon,33,Yes,No
+858,2023-02-11,West,Assault,3,Afternoon,34,No,No
+859,2024-05-03,West,Fraud,5,Morning,29,Yes,No
+860,2024-08-07,Central,Theft,3,Morning,51,Yes,No
+861,2024-12-07,East,Fraud,3,Night,22,No,Yes
+862,2024-11-08,North,Assault,4,Evening,38,No,No
+863,2023-03-29,East,Fraud,4,Morning,35,No,No
+864,2024-07-17,South,Theft,3,Night,12,No,No
+865,2024-09-09,Central,Assault,1,Morning,,No,No
+866,2024-05-24,North,Robbery,4,Evening,unknown,No,No
+867,2024-08-21,South,Theft,1,Night,62,Yes,No
+868,2024-09-03,East,Theft,5,Night,42,No,No
+869,2023-11-22,Central,Theft,3,Night,10,Yes,No
+870,2023-01-30,West,Assault,4,Evening,5,No,No
+871,2023-11-30,East,THEFT ,2,Night,44,No,No
+872,2023-05-28,West,Cybercrime,1,Morning,33,No,No
+873,2023-03-25,West,Assault,3,Night,50,No,No
+874,2023-04-02,Central,Vehicle Theft,3,Night,22,No,Yes
+875,2024-05-24,Central,Cybercrime,2,Night,39,No,No
+876,2024-01-04,East,Theft,3,Afternoon,46,No,Yes
+877,2024-01-30,Central,Fraud,5,Morning,28,No,No
+878,2024-06-27,Central,Vehicle Theft,4,Evening,28,No,No
+879,2024-02-05,South,Fraud,4,Evening,34,Yes,No
+880,2024-04-04,West,Assault,4,Evening,42,No,No
+881,2023-03-04,East,Assault,5,Night,,No,No
+882,2024-09-13,South,Theft,3,Evening,48,No,Yes
+883,2023-11-24,Central,Robbery,1,Afternoon,28,Yes,Yes
+884,2023-04-24,North,Cybercrime,3,Evening,15,No,Yes
+885,2024-08-16,East,Cybercrime,4,Morning,62,No,No
+886,2024-06-20,Central,Theft,2,Afternoon,26,No,Yes
+887,2023-02-08,South,Vandalism,3,Morning,26,Yes,No
+888,2023-05-21,Central,Burglary,2,Night,33,No,Yes
+889,2023-01-12,North,Cybercrime,5,Night,35,No,No
+890,2023-07-17,North,Theft,4,Evening,29,No,No
+891,2023-03-14,East,Cybercrime,4,Afternoon,34,No,No
+892,2024-06-02,West,Vehicle Theft,4,Evening,33,No,No
+893,2024-01-17,Central,Theft,3,Night,36,No,No
+894,2024-12-16,East,Theft,3,Night,5,No,No
+895,2024-07-01,,Vehicle Theft,2,Evening,60,No,No
+896,2024-03-22,West,Theft,1,Night,32,No,Yes
+897,2024-01-07,West,Robbery,3,Evening,42,No,Yes
+898,2023-02-09,Central,Cybercrime,3,Evening,15,No,No
+899,2023-02-21,East,Fraud,4,Night,27,No,No
+900,2024-03-25,South,Assault,5,Afternoon,25,Yes,No
+901,2023-01-04,Central,Assault,5,Afternoon,55,No,No
+902,2023-01-31,North,Theft,2,Afternoon,26,Yes,No
+903,2023-06-09,West,Cybercrime,3,Evening,45,No,No
+904,2024-10-07,South,Burglary,4,Evening,25,Yes,No
+905,2023-12-02,North,Theft,5,Evening,28,No,No
+906,2024-06-01,North,Burglary,5,Evening,31,No,No
+907,2023-10-28,West,Cybercrime,4,Afternoon,52,No,No
+908,2023-05-07,North,Theft,3,Night,8,No,No
+909,2023-09-28,Central,Vehicle Theft,2,Afternoon,16,No,No
+910,2023-03-08,South,Vandalism,4,Night,7,No,Yes
+911,2024-07-16,West,Vehicle Theft,2,Afternoon,19,Yes,No
+912,2023-05-14,Central,CYBERCRIME ,3,Evening,23,No,No
+913,2023-10-02,North,Vehicle Theft,3,Evening,11,No,No
+914,2024-12-16,South,Cybercrime,5,Night,24,No,Yes
+915,2024-03-08,Central,Theft,3,Morning,6,Yes,No
+916,2023-12-01,East,Vandalism,1,Night,20,No,No
+917,2024-02-01,North,Robbery,4,Evening,51,No,No
+918,2024-07-26,Central,Robbery,2,Evening,40,Yes,No
+919,2023-07-05,North,Vehicle Theft,3,Evening,37,Yes,Yes
+920,invalid,,Cybercrime,3,Morning,20,No,No
+921,2024-09-29,West,VANDALISM ,3,Evening,12,No,No
+922,2024-02-22,South,Robbery,4,Afternoon,18,No,Yes
+923,2023-11-22,South,Assault,1,Afternoon,33,No,No
+924,2023-04-16,West,Assault,2,Evening,unknown,No,No
+925,2023-07-01,Central,Assault,4,Evening,47,No,Yes
+926,2024-11-21,East,Assault,2,Morning,43,No,No
+927,2024-01-31,East,Theft,1,Morning,24,No,No
+928,2023-08-08,East,Theft,4,Afternoon,,No,No
+929,2023-11-02,North,Vandalism,4,Afternoon,30,Yes,No
+930,2024-02-26,East,Assault,3,Evening,,No,Yes
+931,2024-01-28,East,Cybercrime,1,Afternoon,63,No,No
+932,2024-05-25,West,Fraud,4,Night,9,No,No
+933,2023-07-07,Central,Theft,1,Afternoon,31,No,Yes
+934,2024-04-18,East,Theft,3,Morning,51,No,No
+935,2023-11-20,,Theft,2,Night,13,No,Yes
+936,2024-11-17,North,Cybercrime,2,Afternoon,25,Yes,No
+937,2023-04-26,East,Theft,3,Evening,,No,No
+938,2023-04-19,Central,Robbery,3,Night,31,No,No
+939,2023-12-04,East,Cybercrime,2,Night,12,No,No
+940,2024-01-07,East,Cybercrime,4,Night,42,No,Yes
+941,2024-05-19,Central,Burglary,3,Morning,43,No,No
+942,2023-10-22,Central,Theft,4,Evening,41,No,Yes
+943,2024-10-29,East,Theft,3,Night,22,No,No
+944,2023-12-13,North,Theft,2,Night,35,Yes,No
+945,2023-04-05,South,Theft,2,Morning,21,No,Yes
+946,2023-03-29,Central,Fraud,1,Afternoon,29,No,Yes
+947,2024-12-11,,Cybercrime,3,Afternoon,64,No,Yes
+948,2023-04-08,South,Robbery,3,Morning,,Yes,Yes
+949,2024-11-22,West,Fraud,1,Evening,17,No,Yes
+950,2023-07-22,Central,Theft,2,Afternoon,37,No,No
+951,2023-03-10,North,Vehicle Theft,2,Afternoon,15,No,No
+952,2023-08-11,East,Fraud,5,Morning,17,No,No
+953,2024-03-24,East,Vehicle Theft,1,Evening,19,No,No
+954,2023-11-09,East,CYBERCRIME ,1,Afternoon,28,No,No
+955,2024-07-27,West,Assault,4,Evening,47,No,No
+956,2024-03-22,West,Theft,4,Morning,,No,No
+957,2023-10-20,Central,Burglary,2,Night,,No,No
+958,2024-04-08,North,Assault,2,Morning,19,No,No
+959,2024-12-10,West,Cybercrime,4,Evening,26,Yes,No
+960,2023-10-28,South,Assault,1,Afternoon,38,No,No
+961,2023-04-23,West,Vandalism,1,Morning,25,Yes,No
+962,2023-10-26,South,ROBBERY ,3,Afternoon,30,Yes,No
+963,2024-09-05,,Theft,5,Morning,40,No,No
+964,2023-06-08,South,Burglary,3,Morning,29,No,No
+965,2024-11-23,West,Fraud,3,Evening,37,No,Yes
+966,2024-03-05,East,Fraud,4,Evening,56,No,Yes
+967,2024-03-15,Central,Assault,5,Morning,32,No,No
+968,2023-08-20,North,Burglary,2,Evening,51,No,Yes
+969,invalid,West,Vandalism,3,Evening,,No,No
+970,2023-01-27,West,Theft,5,Afternoon,13,Yes,Yes
+971,2023-08-07,East,Cybercrime,1,Afternoon,19,No,No
+972,2023-11-02,Central,Theft,4,Morning,22,Yes,Yes
+973,2023-12-15,East,Theft,2,Afternoon,22,Yes,No
+974,2023-12-13,West,Robbery,3,Evening,unknown,Yes,No
+975,2023-04-18,East,Robbery,3,Night,43,No,Yes
+976,2023-06-14,South,Robbery,2,Night,52,No,Yes
+977,2023-03-11,South,Assault,2,Night,38,No,No
+978,2024-02-22,North,Cybercrime,3,Evening,28,No,No
+979,2023-09-14,North,Robbery,4,Morning,5,No,No
+980,2024-02-18,East,Assault,3,Afternoon,35,Yes,Yes
+981,2024-03-06,Central,Assault,3,Afternoon,34,No,No
+982,2024-05-27,Central,Theft,4,Morning,37,No,Yes
+983,2024-02-04,North,Fraud,2,Morning,63,No,No
+984,2024-04-18,East,Burglary,4,Evening,51,Yes,No
+985,2024-03-04,East,Fraud,4,Afternoon,45,Yes,Yes
+986,2024-04-21,South,Theft,5,Afternoon,21,No,No
+987,2024-03-26,South,Cybercrime,3,Night,27,Yes,No
+988,2023-08-19,Central,Assault,2,Afternoon,33,No,Yes
+989,2023-06-29,,Vehicle Theft,4,Night,23,No,Yes
+990,2024-07-28,Central,Assault,4,Afternoon,41,Yes,Yes
+991,2023-09-08,East,Theft,2,Evening,39,Yes,Yes
+992,2024-02-05,East,Vehicle Theft,3,Afternoon,19,No,Yes
+993,2023-05-24,North,Fraud,4,Evening,51,No,No
+994,2023-11-11,North,Vandalism,2,Afternoon,,No,Yes
+995,2024-01-22,North,Assault,3,Afternoon,,No,No
+996,2024-04-01,West,Fraud,3,Evening,33,No,No
+997,2024-01-20,South,Vehicle Theft,4,Afternoon,38,No,No
+998,2023-09-21,East,Fraud,2,Afternoon,48,No,No
+999,2024-12-03,South,Assault,1,Night,29,Yes,Yes
+1000,2024-01-10,East,Fraud,1,Morning,46,No,Yes
+522,2023-04-17,East,Vandalism,2,Night,,No,No
+738,2023-09-01,South,Assault,3,Evening,unknown,No,No
+741,2024-08-19,South,Vehicle Theft,2,Evening,42,No,Yes
+661,2023-05-10,East,Theft,4,Night,36,No,Yes
+412,2023-06-17,South,Vehicle Theft,2,Evening,48,No,No
+679,2024-01-17,South,Theft,3,Morning,44,Yes,No
+627,2023-09-04,North,Robbery,3,Afternoon,36,No,No
+514,2024-08-19,Central,Cybercrime,5,Afternoon,46,No,No
+860,2024-08-07,Central,Theft,3,Morning,51,Yes,No
+137,2024-03-16,North,FRAUD ,3,Morning,42,No,No
+812,2024-10-03,East,Cybercrime,2,Evening,5,Yes,Yes
+77,2023-08-30,Central,CYBERCRIME ,4,Night,25,No,Yes
+637,2023-06-21,South,Assault,4,Afternoon,45,No,No
+974,2023-12-13,West,Robbery,3,Evening,unknown,Yes,No
+939,2023-12-04,East,Cybercrime,2,Night,12,No,No
+900,2024-03-25,South,Assault,5,Afternoon,25,Yes,No
+281,2023-07-21,Central,Burglary,3,Evening,42,Yes,Yes
+884,2023-04-24,North,Cybercrime,3,Evening,15,No,Yes
+762,2024-02-08,West,Assault,2,Evening,25,No,No
+320,2024-07-15,South,Burglary,5,Afternoon,22,Yes,No

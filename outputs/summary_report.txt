@@ -1,0 +1,48 @@
+CRIME AND PUBLIC SAFETY ANALYSIS - SUMMARY REPORT
+==================================================
+Records before cleaning : 1020
+Records after cleaning  : 980
+Duplicates removed      : 20
+Invalid dates removed   : 20
+Missing values handled  : {'district': 28, 'victim_age': 58}
+
+Summary statistics:
+            mean  median    std  min   max
+severity     2.9     3.0   1.08  1.0   5.0
+victim_age  33.7    33.0  13.22  5.0  82.0
+
+Crime type distribution:
+               count  percent
+crime_type                   
+Theft            225    22.96
+Assault          145    14.80
+Fraud            128    13.06
+Cybercrime       107    10.92
+Vehicle Theft    104    10.61
+Burglary         103    10.51
+Vandalism         90     9.18
+Robbery           78     7.96
+
+District distribution:
+          count  percent
+district                
+South       208    21.22
+North       197    20.10
+East        191    19.49
+West        179    18.27
+Central     177    18.06
+Unknown      28     2.86
+
+Arrest rate by crime type (%):
+crime_type
+Robbery          42.31
+Burglary         41.75
+Fraud            35.16
+Theft            35.11
+Cybercrime       33.64
+Vandalism        32.22
+Assault          28.28
+Vehicle Theft    27.88
+
+Most common crime : Theft
+Highest arrest rate: Robbery (42.31%)
